@@ -65,6 +65,14 @@ nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;jus
 .callout .kick{color:#fff;opacity:.85}.callout .small{color:#fff;font-size:20px;margin:18px auto 10px;opacity:.95}
 .callout h3{font-size:clamp(2.2rem,5.4vw,4.6rem)}.callout h3 .fire{color:var(--ink)}
 .story p.hid{font:italic 700 clamp(1.5rem,2.6vw,2.2rem)/1.2 Fraunces,serif;color:var(--fg);max-width:26ch}
+.react-note{color:var(--sub);margin:-24px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}.chips a{padding:8px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:14px}.chips a.on{background:var(--orange);border-color:var(--orange);color:#fff}.chips a.pop{border-color:var(--orange);color:var(--orange)}
+.ch .go{text-decoration:none}
+.rx{display:flex;align-items:center;gap:6px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(128,128,128,.25);flex-wrap:wrap}
+.rx button{border:1px solid rgba(128,128,128,.3);background:none;color:inherit;border-radius:999px;padding:6px 11px;font:500 14px Inter;cursor:pointer;transition:transform .15s}
+.rx button:hover{transform:scale(1.08)}.rx button.me{background:var(--orange);border-color:var(--orange);color:#fff}
+.rx .sh{margin-left:auto;display:flex;gap:6px}.rx .sh a{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(128,128,128,.3);text-decoration:none;font:700 13px Inter}
+.pl .rp{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;color:var(--orange);text-decoration:none}
 /* chapters */
 .sec{padding:100px 0}
 .sec h2.disp{font-size:clamp(2.4rem,6vw,5.4rem)}
@@ -163,21 +171,24 @@ footer{border-top:1px solid var(--line);padding:34px 28px;display:flex;justify-c
     <h2 class="disp">The book,<br/><span class="fire">in public</span></h2>
     <div class="legend"><span><b>Odd chapters</b> · the side you see</span><span><em>Even chapters</em> · the side on fire</span></div>
   </div>
+  <p class="react-note">React on any chapter. What lands with you shapes what I write next.</p>
+  <div class="chips"><a class="on" href="../blog.html">All</a><a href="../blog.html?pillar=Own+Your+Story">Own Your Story</a><a href="../blog.html?pillar=Practical+Innovator">Practical Innovator</a><a href="../blog.html?pillar=MS+Awareness">MS Awareness</a><a href="../blog.html?pillar=Inspiration+%26+Advocacy">Inspiration &amp; Advocacy</a><a href="../blog.html?pillar=Trigeminal+Neuralgia">Trigeminal Neuralgia</a><a href="../blog.html?pillar=Family+%26+Roots">Family &amp; Roots</a><a class="pop" href="../blog.html">Most Popular</a></div>
   <div class="chapters">
-    <a class="ch odd" href="../blog.html"><span class="n">Chapter 1 · Practical Innovator</span><h3>Practical Innovators 🧡</h3><p>Practical Innovators are entrepreneurs who don’t have the luxury of quitting. People depend on us — financially, emotionally, spiritually.</p><span class="go">Read the chapter →</span></a>
-    <a class="ch even" href="../blog.html"><span class="n">Chapter 2 · Own Your Story</span><h3>I just had to let it go</h3><p>“I just had to let it go.” 🧡 – John Lennon, Watching the Wheels. That line hit me like a freight train the first time I really heard this song after my Dx.</p><span class="go">Read the chapter →</span></a>
+    <div class="ch odd"><span class="n">Chapter 1 · Practical Innovator</span><h3>Practical Innovators 🧡</h3><p>Practical Innovators are entrepreneurs who don’t have the luxury of quitting. People depend on us — financially, emotionally, spiritually. And no matter what life throws our way…</p><a class="go" href="../blog.html">Read the chapter →</a><div class="rx" data-id="practical-innovators"><button data-k="up">👍 <b>0</b></button><button data-k="fire">🔥 <b>0</b></button><button data-k="love">🧡 <b>0</b></button><span class="sh"><a href="https://www.linkedin.com/sharing/share-offsite/?url=https://forwardwithfire.com/blog" aria-label="Share on LinkedIn">in</a><a href="https://www.facebook.com/sharer/sharer.php?u=https://forwardwithfire.com/blog" aria-label="Share on Facebook">f</a><a href="https://twitter.com/intent/tweet?url=https://forwardwithfire.com/blog" aria-label="Share on X">𝕏</a><a href="#" class="cp" aria-label="Copy link">⧉</a></span></div></div>
+    <div class="ch even"><span class="n">Chapter 2 · Own Your Story</span><h3>I just had to let it go</h3><p>“I just had to let it go.” 🧡 – John Lennon, Watching the Wheels. That line hit me like a freight train the first time I really heard this song after my Dx. And honestly, this post…</p><a class="go" href="../blog.html">Read the chapter →</a><div class="rx" data-id="let-it-go"><button data-k="up">👍 <b>1</b></button><button data-k="fire">🔥 <b>2</b></button><button data-k="love">🧡 <b>0</b></button><span class="sh"><a href="https://www.linkedin.com/sharing/share-offsite/?url=https://forwardwithfire.com/blog" aria-label="Share on LinkedIn">in</a><a href="https://www.facebook.com/sharer/sharer.php?u=https://forwardwithfire.com/blog" aria-label="Share on Facebook">f</a><a href="https://twitter.com/intent/tweet?url=https://forwardwithfire.com/blog" aria-label="Share on X">𝕏</a><a href="#" class="cp" aria-label="Copy link">⧉</a></span></div></div>
   </div>
+  <div style="margin-top:28px"><a class="btn" href="../blog.html">All chapters →</a></div>
 </section>
 
 <section class="sec wrap" style="padding-top:0">
-  <div class="head"><h2 class="disp" style="font-size:clamp(2rem,4vw,3.4rem)">Six pillars I write from</h2><span class="legend">Pick the one that sounds like your week.</span></div>
+  <div class="head" id="movement"><h2 class="disp" style="font-size:clamp(2rem,4vw,3.4rem)">The Movement</h2><span class="legend">Six pillars I write from. Pick the one that sounds like your week.</span></div><div class="head" style="display:none"><span class="legend">Pick the one that sounds like your week.</span></div>
   <div class="pillars">
-    <div class="pl"><h4>Own Your Story</h4><p>Coming out publicly about MS, and letting go of the life I thought I had to live.</p></div>
-    <div class="pl"><h4>Trigeminal Neuralgia</h4><p>The burning pain of MS we rarely talk about.</p></div>
-    <div class="pl"><h4>Practical Innovator</h4><p>For entrepreneurs who don't have the luxury of quitting.</p></div>
-    <div class="pl"><h4>MS Awareness</h4><p>What this disease actually is, and why visibility matters.</p></div>
-    <div class="pl"><h4>Family &amp; Roots</h4><p>The people who make the fight worth it.</p></div>
-    <div class="pl"><h4>Inspiration &amp; Advocacy</h4><p>Finding power in the truth, and in being underestimated.</p></div>
+    <div class="pl"><h4>Own Your Story</h4><p>Coming out publicly about MS, and letting go of the life I thought I had to live.</p><a class="rp" href="../blog.html?pillar=Own+Your+Story">Read posts →</a></div>
+    <div class="pl"><h4>Trigeminal Neuralgia</h4><p>The burning pain of MS we rarely talk about.</p><a class="rp" href="../blog.html?pillar=Trigeminal+Neuralgia">Read posts →</a></div>
+    <div class="pl"><h4>Practical Innovator</h4><p>For entrepreneurs who don't have the luxury of quitting.</p><a class="rp" href="../blog.html?pillar=Practical+Innovator">Read posts →</a></div>
+    <div class="pl"><h4>MS Awareness</h4><p>What this disease actually is, and why visibility matters.</p><a class="rp" href="../blog.html?pillar=MS+Awareness">Read posts →</a></div>
+    <div class="pl"><h4>Family &amp; Roots</h4><p>The people who make the fight worth it.</p><a class="rp" href="../blog.html?pillar=Family+%26+Roots">Read posts →</a></div>
+    <div class="pl"><h4>Inspiration &amp; Advocacy</h4><p>Finding power in the truth, and in being underestimated.</p><a class="rp" href="../blog.html?pillar=Inspiration+%26+Advocacy">Read posts →</a></div>
   </div>
 </section>
 
@@ -192,7 +203,7 @@ footer{border-top:1px solid var(--line);padding:34px 28px;display:flex;justify-c
   <div class="card or" id="walk">
     <div class="kick" style="color:#fff">Walk MS · Team Lobo</div>
     <h3>Real impact.<br/>Real lives.</h3>
-    <div class="stats"><div><b>1M+</b><span>People living with MS in the U.S.</span></div><div><b>12K+</b><span>Community following the journey</span></div></div>
+    <div class="stats"><div><b>20+</b><span>Chapters written in public</span></div><div><b>1M+</b><span>People living with MS in the U.S.</span></div><div><b>12K+</b><span>Community following the journey</span></div></div>
     <p style="margin-top:24px"></p>
     <a class="btn" href="https://www.nationalmssociety.org">🧡 National MS Society</a>
   </div>
@@ -216,6 +227,9 @@ if(location.search.includes('seen'))setTimeout(()=>b.click(),0);
 b.onclick=()=>{const seen=h.dataset.side==='fire';h.dataset.side=seen?'seen':'fire';
 document.getElementById('flipSub').textContent=seen?'This is what you see.':'This is what I feel.';
 document.getElementById('flipTxt').textContent=seen?'See what I feel 🔥':'See what you see →';};
+document.querySelectorAll('.rx').forEach(r=>{const id=r.dataset.id;r.querySelectorAll('button').forEach(b=>{const key='fwf-'+id+'-'+b.dataset.k;const n=b.querySelector('b');if(localStorage.getItem(key)){b.classList.add('me');n.textContent=+n.textContent+1}
+b.onclick=()=>{const on=b.classList.toggle('me');n.textContent=+n.textContent+(on?1:-1);on?localStorage.setItem(key,1):localStorage.removeItem(key)}});
+r.querySelector('.cp').onclick=e=>{e.preventDefault();navigator.clipboard&&navigator.clipboard.writeText('https://forwardwithfire.com/blog');e.target.textContent='✓'}});
 </script>
 </body>
 </html>
