@@ -51,6 +51,20 @@ nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;jus
 .bridge{text-align:center;padding:110px 28px}
 .bridge h2{font-size:clamp(2rem,5vw,4.6rem);max-width:18ch;margin:0 auto}
 .bridge p{max-width:56ch;margin:28px auto 0;color:var(--sub);font-size:18px}
+.story p.lead{font-size:21px;color:var(--fg)}
+.split{display:grid;grid-template-columns:1fr 1fr;max-width:900px;margin:54px auto 10px;border-radius:20px;overflow:hidden;text-align:left}
+.split>div{padding:38px 40px}.split .sv{background:var(--cream);color:var(--ink)}.split .sv .kick{color:var(--deep)}
+.split .sv p{font:800 clamp(1.6rem,2.6vw,2.3rem)/1.05 Sora;text-transform:uppercase;letter-spacing:-.02em;color:var(--ink);margin:16px 0 0}
+.split .fv{background:radial-gradient(120% 100% at 100% 0,#3a1607,#120c0a 65%);color:var(--cream);border:1px solid rgba(234,90,28,.35)}
+.split .fv p{font:italic 500 19px/1.55 Fraunces,Georgia,serif;color:#f1d9c4;margin:16px 0 0}
+.story blockquote{max-width:24ch;margin:70px auto 0;font:italic 700 clamp(1.8rem,3.6vw,3rem)/1.15 Fraunces,serif;color:var(--orange)}
+.story blockquote span{display:block;margin-top:18px;font:400 18px/1.6 Inter;color:var(--sub);font-style:normal}
+.notv{font-size:clamp(2.6rem,7vw,6rem);margin:70px 0 10px}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.callout{max-width:1000px;margin:70px auto 40px;padding:56px 40px;border-radius:22px;background:var(--orange);color:#fff;text-align:center}
+.callout .kick{color:#fff;opacity:.85}.callout .small{color:#fff;font-size:20px;margin:18px auto 10px;opacity:.95}
+.callout h3{font-size:clamp(2.2rem,5.4vw,4.6rem)}.callout h3 .fire{color:var(--ink)}
+.story p.hid{font:italic 700 clamp(1.5rem,2.6vw,2.2rem)/1.2 Fraunces,serif;color:var(--fg);max-width:26ch}
 /* chapters */
 .sec{padding:100px 0}
 .sec h2.disp{font-size:clamp(2.4rem,6vw,5.4rem)}
@@ -129,10 +143,19 @@ footer{border-top:1px solid var(--line);padding:34px 28px;display:flex;justify-c
   </div>
 </section>
 
-<section class="bridge" id="story">
+<section class="bridge story" id="story">
   <div class="kick">March 2023</div>
   <h2 class="disp" style="margin-top:18px">You cannot build around what you <span class="fire">refuse to diagnose.</span></h2>
-  <p>Multiple Sclerosis and Trigeminal Neuralgia. I kept it quiet for two years — running companies, showing up, saying nothing. <em>Hiding cost me more than the diagnosis did.</em> Then I named it, and rebuilt my life and career around my health instead of against it. Now I write the whole thing in public, chapter by chapter, while I live it.</p>
+  <p class="lead">Multiple Sclerosis and Trigeminal Neuralgia. I kept it quiet for two years in corporate America. It was an absolute disaster because I thought I could hide.</p>
+  <div class="split">
+    <div class="sv"><div class="kick">What you saw</div><p>Running companies.<br/>Showing up.<br/>Saying nothing.</p></div>
+    <div class="fv"><div class="kick">What I lived</div><p>For over two years I was in the middle of a flare-up. Pain, fatigue and anxiety. My brain fog was substantial. My anxiety was off the charts. My balance was off.</p></div>
+  </div>
+  <div class="callout"><div class="kick">Corporate America</div><p class="small">It was just not sustainable in corporate America,</p><h3 class="disp">but corporate America <span class="fire">didn't welcome that.</span></h3></div>
+  <p class="hid">Hiding cost me more than the diagnosis did.</p>
+  <blockquote>People have to give people the chance.<span>Give people a chance to understand what's going on. Put it in their hands.</span></blockquote>
+  <h3 class="disp notv">I am <span class="fire">not a victim.</span></h3>
+  <p>Then I named it and rebuilt my life and career around my health instead of against it. Now I write the whole thing in public, chapter by chapter, while I live it.</p>
 </section>
 
 <section class="sec wrap" id="chapters">
